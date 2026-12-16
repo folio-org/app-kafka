@@ -1,0 +1,8 @@
+{
+  "id" : "app-kafka-1.0.0-SNAPSHOT.100200000000002",
+  "name" : "app-kafka",
+  "version" : "1.0.0-SNAPSHOT.100200000000002",
+  "description" : "Virtual application descriptor for Apache Kafka",
+  "scope" : "platform",
+  "dependencies" : [ ]
+}
